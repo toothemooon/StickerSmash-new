@@ -3,10 +3,12 @@ import { Image } from "expo-image";
 
 type Props = {
   imgSource: ImageSourcePropType;
+  selectedImage?: string;
 };
 
 export default function ImageViewer(props: Props) {
-  return <Image source={props.imgSource} style={styles.image} />;
+  const imageSource = props.selectedImage ? { uri: props.selectedImage } : props.imgSource;
+  return <Image source={imageSource} style={styles.image} />;
 }
 
 const styles = StyleSheet.create({
