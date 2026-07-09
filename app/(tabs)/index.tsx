@@ -1,3 +1,4 @@
+import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { View, StyleSheet, ImageSourcePropType } from "react-native";
 // Home page
 import ImageViewer from "../components/ImageViewer";
